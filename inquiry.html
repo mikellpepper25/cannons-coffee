@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cannons Coffee Inquiry</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <form id="inquiry-form">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" />
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" />
+      <label for="phone">Phone:</label>
+      <input type="tel" id="phone" name="phone" />
+      <label for="comments">Comments:</label>
+      <textarea id="comments" name="comments"></textarea>
+      <label for="flavor">Favorite coffee flavor:</label>
+      <select id="flavor" name="flavor">
+        <option value="">--Please choose an option--</option>
+        <option value="vanilla">Vanilla</option>
+        <option value="caramel">Caramel</option>
+        <option value="hazelnut">Hazelnut</option>
+      </select>
+      <p>What are you interested in?</p>
+
+      <div class="radio-option">
+        <input type="radio" id="buying" name="interest" value="buying coffee" />
+        <label for="buying">Buying coffee</label>
+      </div>
+
+      <div class="radio-option">
+        <input
+          type="radio"
+          id="employment"
+          name="interest"
+          value="seeking employment"
+        />
+        <label for="employment">Seeking employment</label>
+      </div>
+      <button type="submit">Submit</button>
+    </form>
+
+    <p id="message"></p>
+
+    <script src="custom-inquiry.js"></script>
+  </body>
+</html>
