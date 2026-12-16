@@ -7,44 +7,53 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <header>
-      <div class="header">
+    <div class="container">
+      <header>
+        <div class="header">
+          <img
+            src="images/logo-nav.png"
+            alt="Cannons Coffee Logo, Beans of Joy"
+          />
+          <h1>Cannons Coffee</h1>
+        </div>
+      <nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="latte.html">Coffee</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="inquiry.html">Inquiry</a></li>
+    <li>
+      <a href="login.html">
+        <img src="images/avatar.jpeg" alt="Login" class="avatar">
+      </a>
+    </li>
+  </ul>
+</nav>
+      </header>
+      <form id="login-form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" />
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" />
+
+        <button type="submit">Submit</button>
+      </form>
+
+      <p id="welcome-message"></p>
+      <footer>
         <img
           src="images/logo-nav.png"
           alt="Cannons Coffee Logo, Beans of Joy"
         />
-        <h1>Cannons Coffee</h1>
-      </div>
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="latte.html">Coffee</a></li>
-          <li>
-            <a href="https://thehoneysucklecoffeeco.com/" target="_blank"
-              >About</a
-            >
-          </li>
-          <li><a href="mailto:mikellpepper25@gmail.com">Contact</a></li>
-          <li><a href="inquiry.html">Inquiry</a></li>
-          <li><a href="login.html">Login</a></li>
-        </ul>
-      </nav>
-    </header>
-    <form id="login-form">
-      <label for="name">Name:</label>
-      <input type="text" id="name" name="name" />
-
-      <label for="email">Email:</label>
-      <input type="email" id="email" name="email" />
-
-      <label for="password">Password:</label>
-      <input type="password" id="password" name="password" />
-
-      <button type="submit">Submit</button>
-    </form>
-
-    <p id="welcome-message"></p>
-
+        <h2>cannons coffee</h2>
+        <p>Est. 2014</p>
+        <p>©2026 Cannons Coffee. All Rights Reserved.</p>
+      </footer>
+    </div>
     <script src="custom-login.js"></script>
   </body>
 </html>

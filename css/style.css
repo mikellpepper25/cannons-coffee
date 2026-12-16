@@ -27,6 +27,13 @@ body {
   --white: #ffffff;
   --light-blue: #cadbf8;
   --font-family: "Montserrat", sans-serif;
+
+  /* About Me Colors */
+  --midnight: #49325e;
+  --lavender: #d8b4fe;
+  --electric-lime: #efff00;
+  --retro-peach: #b8e8fa;
+  --warm-cream: #fdf5ff;
 }
 .container {
   max-width: 1200px;
@@ -336,4 +343,80 @@ footer p {
   color: var(--white);
   text-align: center;
   padding: 2rem;
+}
+.avatar {
+  width: 32px;
+  height: auto;
+  vertical-align: middle;
+}
+/* About Me Page */
+
+.about-intro {
+  background-color: var(--warm-cream);
+  color: var(--midnight);
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.about-intro h1 {
+  color: var(--midnight);
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+.about-intro h2 {
+  color: var(--midnight);
+  font-size: 1.5rem;
+}
+.about-interests {
+  background-color: var(--lavender);
+  color: var(--midnight);
+  padding: 2rem;
+  text-align: center;
+}
+.interest-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.interest-card {
+  background-color: var(--warm-cream);
+  padding: 1.5rem;
+  border-radius: 15px;
+  border-bottom: 4px solid var(--electric-lime);
+  flex: 1;
+  min-width: 200px;
+}
+.about-facts {
+  background-color: var(--retro-peach);
+  color: var(--midnight);
+  padding: 2rem;
+}
+
+.about-facts h2 {
+  text-align: center;
+}
+
+.about-facts ul {
+  list-style: none;
+  padding: 0;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.about-facts li {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background-color: var(--warm-cream);
+  border-radius: 15px;
+}
+.about-photo {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid var(--lavender);
+  object-position: center 30%;
 }
